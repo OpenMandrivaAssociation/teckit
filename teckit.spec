@@ -7,11 +7,11 @@
 
 Name:		teckit
 Version:	2.5.11
-Release:	2
+Release:	3
 Summary:	Conversion library and mapping compiler
 License:	LGPL
 Group:		System/Libraries
-URL:		https://scripts.sil.org/teckit
+URL:		https://github.com/silnrsi/teckit
 Source0:	https://github.com/silnrsi/teckit/releases/download/v%{version}/teckit-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
